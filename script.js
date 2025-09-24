@@ -15,15 +15,16 @@ const interval = setInterval(() => {
   const minutes = Math.floor((distance % (1000 * 60 * 60)) / (1000 * 60));
   const secondes = Math.floor((distance % (1000 * 60)) / 1000);
 
+
   // Afficher le résultat
   minuteurDiv.innerHTML = `
     <h2>Dépêche il reste :</h2>
-    <p>${jours}j ${heures}h ${minutes}m ${secondes}s</p>
+    <p>${jours}j ${heures}h ${minutes}m ${secondes}s ⏳</p>
   `;
 
   // Quand la date est atteinte
   if (distance < 0) {
     clearInterval(interval);
-    minuteurDiv.innerHTML = "<p>Le site est maintenant disponible ! 🎉</p>";
+    minuteurDiv.innerHTML = "<p>La PISCINE CERCO est ouverte ! 🎉</p>";
   }
 }, 1000);
